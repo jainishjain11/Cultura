@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/main"
+    android:padding="0dp">
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- Ensure this LinearLayout has the correct width -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- User Greeting Section -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:layout_marginStart="4dp"
+
+                android:layout_marginTop="4dp"
+                android:layout_marginEnd="0dp"
+                android:background="@drawable/outline_box"
+                android:padding="1dp">
+
+                <ImageView
+                    android:id="@+id/imageView5"
+                    android:layout_width="43dp"
+                    android:layout_height="43dp"
+
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="12dp"
+                    app:srcCompat="@drawable/logo" />
+
+                <ImageButton
+                    android:id="@+id/profile"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_alignParentEnd="true"
+
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="1dp"
+                    android:layout_marginEnd="12dp"
+
+                    android:src="@drawable/profile"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="15dp"
+                    android:background="@color/black"
+                    android:contentDescription="@string/profile_image_description"
+                    android:scaleType="centerCrop" />
+
+
+                <TextView
+                    android:id="@+id/stayFitText"
+                    android:layout_width="106dp"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentTop="true"
+                    android:layout_marginTop="23dp"
+                    android:layout_marginEnd="160dp"
+                    android:layout_toStartOf="@+id/profile"
+                    android:gravity="center"
+                    android:text="CULTURA"
+                    android:textColor="@color/main"
+                    android:textSize="20sp"
+
+
+                    android:textStyle="bold" />
+
+
+            </RelativeLayout>
+
+            <!-- Greeting Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="77dp"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                android:layout_marginEnd="10dp"
+                android:gravity="center_vertical">
+
+
+                <LinearLayout
+                    android:layout_width="308dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:paddingEnd="8dp">
+
+                    <TextView
+                        android:id="@+id/greetingText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="   Hello,"
+                        android:textColor="#1E88E5"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/nameTextView"
+                        android:layout_width="312dp"
+                        android:layout_height="57dp"
+                        android:layout_marginBottom="0dp"
+                        android:textColor="#FFFFFF"
+                        android:textSize="30sp"
+                        android:textStyle="italic" />
+                </LinearLayout>
+
+                <ImageButton
+                    android:id="@+id/Trackrecord"
+                    android:layout_marginTop="-11dp"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_marginEnd="22dp"
+                    android:background="@color/main"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/track_record" />
+            </LinearLayout>
+
+            <!-- Start Workout Button -->
+
+            <!-- Diet Plan Button -->
+            <Button
+                android:id="@+id/Search_button"
+                android:layout_width="359dp"
+
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="40dp"
+                android:background="@drawable/rounded_button"
+                android:drawableLeft="@drawable/ic_search"
+                android:drawablePadding="10dp"
+                android:padding="10dp"
+                android:text="Know about your culture"
+                android:textColor="@color/main"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/Ongoing_events_Button"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/review"
+
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:text="📍 Ongoing Events 🎭"
+                />
+
+
+            <Button
+                android:id="@+id/Create_events_Button"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="40dp"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/review"
+
+                android:textColor="#FFFFFF"
+                android:textSize="13sp"
+                android:text="📢 Create Your Own Event or Protest ✊" />
+            />
+            <Button
+                android:id="@+id/Prevent_Heritage_Sites_Button"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="40dp"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/review"
+                android:textColor="#FFFFFF"
+                android:textSize="13sp"
+                android:text="🏛️ Contribute to Save Heritage Sites 🌍"
+
+                />
+
+
+            <!-- Weight Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="142dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="30dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/Donation_Button"
+
+                    android:layout_width="141dp"
+                    android:layout_height="132dp"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/deight"
+                    android:text="Donation 💰 "
+                    android:textColor="#FFFFFF"
+                    android:textSize="10dp"
+                    android:textStyle="bold" />
+
+
+                <Button
+                    android:id="@+id/Upcoming_Button"
+                    android:layout_width="225dp"
+                    android:layout_height="87dp"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginEnd="0dp"
+                    android:backgroundTint="#4F4F4F"
+                    android:background="@drawable/another_background"
+                    android:text="📅✨ Upcoming Events"
+                    android:textColor="#FFFFFF"
+                    android:textSize="10dp"
+                    android:textStyle="bold" />
+
+
+            </LinearLayout>
+            <Button
+                android:id="@+id/btn_health_connect"
+                android:layout_width="369dp"
+                android:layout_height="85dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="60dp"
+                android:layout_marginBottom="60dp"
+                android:background="@drawable/moredetails"
+                android:padding="16dp"
+                android:text="Get more detailed data about \nCultura. Learn more"
+                android:textAlignment="center"
+                android:textColor="#FFFFFF" />
+
+            <TextView
+                android:id="@+id/adsText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ADDS -->"
+
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:padding="8dp"
+                android:layout_marginTop="40dp"/>
+
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_marginBottom="50dp"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="310dp"
+                        android:layout_height="259dp"
+                        android:layout_margin="8dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/img_2" />
+
+                    <ImageView
+                        android:layout_width="310dp"
+                        android:layout_height="259dp"
+                        android:layout_margin="8dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/img_4" />
+
+                    <ImageView
+                        android:layout_width="310dp"
+                        android:layout_height="259dp"
+                        android:layout_margin="8dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/img_3" />
+
+
+
+                    <TextView
+                        android:id="@+id/adds"
+                        android:layout_width="227dp"
+                        android:layout_height="61dp"
+                        android:paddingTop="30dp"
+                        android:paddingBottom="-10dp"
+                        android:text="  ADDS --->"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+
+
+
+
+
+            <!-- Advertisement Section -->
+            <ImageView
+                android:id="@+id/watchAdImage"
+
+                android:layout_width="390dp"
+                android:layout_height="362dp"
+                android:layout_margin="10dp"
+                android:layout_marginEnd="100dp"
+
+                android:layout_marginTop="100dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img_6" />
+
+
+
+
+
+
+
+
+
+            <!-- Advertisement Section -->
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Navigation Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="1dp"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:paddingBottom="0dp"> <!-- Optional padding -->
+
+        <ImageButton
+            android:id="@+id/home"
+            android:layout_width="27dp"
+            android:layout_height="25dp"
+            android:layout_marginEnd="52dp"
+            android:layout_marginStart="34dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="1dp"
+            android:background="@color/main"
+            android:scaleType="centerCrop"
+            android:src="@drawable/home" />
+
+        <ImageButton
+            android:id="@+id/events"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:layout_marginEnd="52dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="0dp"
+            android:background="@color/main"
+            android:scaleType="centerCrop"
+            android:src="@drawable/calories" />
+
+
+
+
+        <ImageButton
+            android:id="@+id/add"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginEnd="52dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="0dp"
+            android:background="@color/main"
+            android:scaleType="centerCrop"
+            android:src="@drawable/fitness" />
+        <ImageButton
+            android:id="@+id/store"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:layout_marginEnd="52dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="0dp"
+            android:background="@color/main"
+            android:scaleType="centerCrop"
+            android:src="@drawable/store" />
+
+
+        <ImageButton
+            android:id="@+id/setting"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:layout_marginEnd="52dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="0dp"
+            android:background="@color/main"
+            android:scaleType="centerCrop"
+            android:src="@drawable/settings" />
+
+
+
+    </LinearLayout>
+
+</LinearLayout>

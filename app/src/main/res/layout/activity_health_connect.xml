@@ -1,0 +1,156 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main"
+    android:padding="20dp">
+
+    <!-- Back Button -->
+    <ImageButton
+        android:id="@+id/backButton"
+        android:layout_width="28dp"
+        android:layout_height="24dp"
+        android:layout_marginTop="7dp"
+        android:layout_marginEnd="8dp"
+        android:background="@color/main"
+        android:scaleType="centerCrop"
+        android:src="@drawable/back"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true" />
+
+    <!-- Header Text -->
+    <TextView
+        android:id="@+id/topTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-7dp"
+        android:layout_toEndOf="@id/backButton"
+        android:layout_alignParentEnd="true"
+        android:textColor="#000000"
+        android:textSize="35sp"
+        android:text="Cultura..." />
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_below="@id/topTextView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+            <!-- What is Cultura? -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📌 What is Cultura?"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:paddingBottom="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cultura is a platform dedicated to promoting and preserving cultural heritage. It provides insights into historical sites, traditions, art, music, and languages from around the world. Users can explore various cultures, engage with their history, and contribute their own knowledge."
+                android:textSize="16sp"
+                android:textColor="@android:color/black"
+                android:paddingBottom="10dp"/>
+
+            <!-- Features -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🌍 Features of Cultura"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:paddingBottom="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="✅ Learn About Cultural Heritage\n✅ Discover Heritage Sites\n✅ Explore Traditional Arts and Crafts\n✅ Listen to Music and Watch Dance Performances\n✅ Read about Languages and Literature\n✅ Stay Updated on Cultural Events and Festivals\n✅ Participate in Cultural Quizzes and Discussions\n✅ Contribute Your Own Cultural Stories and Experiences\n✅ Connect with Like-Minded People Interested in Culture"
+                android:textSize="16sp"
+                android:textColor="@android:color/black"
+                android:paddingBottom="10dp"/>
+
+            <!-- How Cultura Works -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📌 How Cultura Works?"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:paddingBottom="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1️⃣ Explore Cultural Content - Navigate through articles, images, and videos.\n2️⃣ Learn and Engage - Participate in quizzes and discussions to enhance your knowledge.\n3️⃣ Attend Events - Discover and attend exhibitions, heritage walks, and festivals near you.\n4️⃣ Share and Contribute - Upload cultural experiences, articles, and photographs.\n5️⃣ Community Interaction - Connect with other culture enthusiasts and experts."
+                android:textSize="16sp"
+                android:textColor="@android:color/black"
+                android:paddingBottom="10dp"/>
+
+            <!-- Who Can Use Cultura? -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🧑‍🤝‍🧑 Who Can Use Cultura?"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:paddingBottom="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🌟 Anyone interested in learning about different cultures.\n🌟 Students and Researchers studying history, anthropology, and art.\n🌟 Travelers who want to understand the heritage of places they visit.\n🌟 Cultural Enthusiasts who want to share and preserve traditions.\n🌟 Artists and Performers looking for inspiration and collaboration opportunities."
+                android:textSize="16sp"
+                android:textColor="@android:color/black"
+                android:paddingBottom="10dp"/>
+
+            <!-- Terms and Conditions -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📜 Terms and Conditions"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:paddingBottom="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. **Usage Rights** - The platform is for educational and cultural purposes only.\n2. **User Responsibilities** - Respect cultural diversity and avoid hate speech.\n3. **Privacy Policy** - User data is securely stored and not shared with third parties.\n4. **Intellectual Property** - Content belongs to Cultura or respective copyright holders.\n5. **Prohibited Activities** - Users must not post misleading, offensive, or inappropriate content.\n6. **Content Moderation** - Cultura reserves the right to remove content that violates guidelines.\n7. **Terms Modification** - Cultura may update terms and conditions as needed."
+                android:textSize="16sp"
+                android:textColor="@android:color/black"
+                android:paddingBottom="10dp"/>
+
+            <!-- Contact & Support -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📧 Contact and Support"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:paddingBottom="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📩 Email: support@cultura.com\n"
+                android:textSize="16sp"
+                android:textColor="@android:color/black"
+                android:paddingBottom="20dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

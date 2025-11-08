@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:background="@color/main"
+>
+
+<!-- Back Button -->
+<ImageButton
+    android:id="@+id/backButton"
+    android:layout_width="28dp"
+    android:layout_height="24dp"
+    android:layout_marginTop="30dp"
+    android:layout_marginStart="13dp"
+    android:background="@color/main"
+    android:scaleType="centerCrop"
+    android:src="@drawable/back"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toTopOf="parent" />
+
+<!-- Top Title TextView -->
+
+
+<!-- WebView for loading website -->
+ <WebView
+     android:id="@+id/webview"
+     android:layout_width="match_parent"
+     android:layout_height="0dp"
+     android:layout_marginBottom="0dp"
+     app:layout_constraintTop_toTopOf="parent"
+     app:layout_constraintBottom_toTopOf="@id/linearLayout"
+     app:layout_constraintStart_toStartOf="parent"
+     app:layout_constraintEnd_toEndOf="parent" />
+
+
+   <LinearLayout
+    android:id="@+id/linearLayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="1dp"
+    android:orientation="horizontal"
+    app:layout_constraintBottom_toBottomOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    android:paddingBottom="0dp"> <!-- Optional padding -->
+
+    <ImageButton
+        android:id="@+id/home"
+        android:layout_width="27dp"
+        android:layout_height="25dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginStart="34dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="1dp"
+        android:background="@color/main"
+        android:scaleType="centerCrop"
+        android:src="@drawable/home" />
+
+    <ImageButton
+        android:id="@+id/events"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="0dp"
+        android:background="@color/main"
+        android:scaleType="centerCrop"
+        android:src="@drawable/calories" />
+
+
+
+
+    <ImageButton
+        android:id="@+id/add"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="0dp"
+        android:background="@color/main"
+        android:scaleType="centerCrop"
+        android:src="@drawable/fitness" />
+    <ImageButton
+        android:id="@+id/store"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="0dp"
+        android:background="@color/main"
+        android:scaleType="centerCrop"
+        android:src="@drawable/store" />
+
+
+    <ImageButton
+        android:id="@+id/setting"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="0dp"
+        android:background="@color/main"
+        android:scaleType="centerCrop"
+        android:src="@drawable/settings" />
+
+
+
+</LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

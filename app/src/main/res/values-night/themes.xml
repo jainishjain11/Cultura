@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Dark theme colors -->
+    <style name="Theme.Cultura" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/white</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariantDark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/colorSecondaryDark</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+
+        <!-- Set status bar color to transparent in dark mode -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+
+        <!-- Set navigation bar color to transparent in dark mode -->
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

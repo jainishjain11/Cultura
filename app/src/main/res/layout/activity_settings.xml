@@ -1,0 +1,178 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/main"
+    android:padding="20dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Back Button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:id="@+id/topTextView"
+            android:gravity="center_vertical"
+            android:paddingBottom="16dp">
+
+            <ImageButton
+                android:id="@+id/backButton"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@null"
+                android:scaleType="centerCrop"
+                android:src="@drawable/back" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:layout_marginStart="16dp"
+
+                android:textColor="#000000"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:text="Settings"/>
+        </LinearLayout>
+
+
+        <!-- Buttons for Each Activity -->
+        <LinearLayout
+            android:id="@+id/buttonContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/topTextView"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btnAdd"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Add" />
+
+            <Button
+                android:id="@+id/btnBase"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Base" />
+
+            <Button
+                android:id="@+id/btnCreateEvents"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Create Events" />
+
+            <Button
+                android:id="@+id/btnDatabaseHelper"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Database Helper" />
+
+            <Button
+                android:id="@+id/btnDonation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Donation" />
+
+            <Button
+                android:id="@+id/btnEvents"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Events" />
+
+            <Button
+                android:id="@+id/btnHealthConnect"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Health Connect" />
+
+            <Button
+                android:id="@+id/btnHome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Home" />
+
+            <Button
+                android:id="@+id/btnLearnMore"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Learn More" />
+
+            <Button
+                android:id="@+id/btnMainActivity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Main Activity" />
+
+            <Button
+                android:id="@+id/btnOngoingEvents"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ongoing Events" />
+
+            <Button
+                android:id="@+id/btnPreventHeritage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Prevent Heritage" />
+
+            <Button
+                android:id="@+id/btnProfile"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Profile" />
+
+            <Button
+                android:id="@+id/btnQuestions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Questions" />
+
+            <Button
+                android:id="@+id/btnReportIssue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Report Issue" />
+
+            <Button
+                android:id="@+id/btnSearch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Search" />
+
+            <Button
+                android:id="@+id/btnStore"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Store" />
+
+            <Button
+                android:id="@+id/btnTrackRecord"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Track Record" />
+
+            <Button
+                android:id="@+id/btnUpcomingEvents"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Upcoming Events" />
+
+            <!-- Logout Button -->
+            <Button
+                android:id="@+id/btnLogout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Logout"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="@color/colorPrimary"
+                android:textColor="@android:color/white"/>
+        </LinearLayout>
+
+    </RelativeLayout>
+</ScrollView>

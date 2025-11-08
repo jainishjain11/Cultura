@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Cultura</string>
+    <string name="profile_image_description">Profile Image</string>
+
+    <string-array name="event_categories">
+        <item>Music</item>
+        <item>Art</item>
+        <item>Sports</item>
+        <item>Technology</item>
+    </string-array>
+
+    <string-array name="event_types">
+        <item>Concert</item>
+        <item>Exhibition</item>
+        <item>Workshop</item>
+        <item>Seminar</item>
+    </string-array>
+</resources>

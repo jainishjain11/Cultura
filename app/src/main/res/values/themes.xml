@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Light theme colors -->
+    <style name="Theme.Cultura" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/black</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+
+        <!-- Set status bar color to transparent -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+
+        <!-- Set navigation bar color to transparent -->
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+
+    </style>
+</resources>

@@ -1,0 +1,137 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="30dp"
+        android:gravity="center_horizontal">
+
+        <!-- Back Button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingBottom="16dp">
+
+            <ImageButton
+                android:id="@+id/backButton"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@null"
+                android:scaleType="centerCrop"
+                android:src="@drawable/back" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="3dp"
+                android:textColor="#000000"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:text="Report An Issue"/>
+        </LinearLayout>
+
+        <!-- Subtitle -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:text="Help us improve by reporting any issues."
+            android:textSize="16sp"
+            android:textColor="@color/colorPrimaryVariant"
+            android:gravity="center"
+            android:paddingHorizontal="20dp"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- Name Field -->
+
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/nameInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/questions"
+                android:hint="Enter Your Name"
+                android:textColorHint="@color/black"
+                android:padding="14dp"/>
+
+
+        <!-- Email Field -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            app:boxStrokeColor="@color/colorPrimary"/>
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/emailInput"
+                android:layout_width="match_parent"
+                android:background="@drawable/questions"
+                android:layout_height="wrap_content"
+                android:hint="Enter Your Email"
+                android:inputType="textEmailAddress"
+                android:textColorHint="@color/black"
+                android:padding="14dp"/>
+
+
+        <!-- Description Field -->
+
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/descriptionInput"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_marginTop="20dp"
+                android:hint="Please Describe the issue"
+                android:textColorHint="@color/black"
+                android:gravity="top"
+                android:background="@drawable/questions"
+                android:padding="14dp"
+                android:inputType="textMultiLine"/>
+
+
+        <!-- Upload Image Button -->
+        <Button
+            android:id="@+id/uploadImageButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📷 Upload Image"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:layout_marginTop="40dp"
+            android:backgroundTint="@color/colorPrimary"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="12dp"/>
+
+        <!-- ImageView to display selected image -->
+        <ImageView
+            android:id="@+id/selectedImageView"
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:layout_marginTop="15dp"
+            android:visibility="gone"
+            android:scaleType="centerCrop"
+            android:background="@drawable/image_placeholder"/>
+
+        <!-- Submit Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/submitButton"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:text="🚀 Submit Report"
+            android:background="@drawable/login_buttons"
+            android:textAllCaps="false"
+            android:padding="16dp"
+            android:textSize="16sp"
+            android:layout_marginTop="40dp"
+            android:backgroundTint="@color/colorPrimary"
+            android:textColor="@android:color/white"
+            android:elevation="6dp"/>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/main">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingBottom="16dp">
+
+            <ImageButton
+                android:id="@+id/backButton"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@null"
+                android:scaleType="centerCrop"
+                android:src="@drawable/back" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+
+                android:textColor="#000000"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:text="Let's Collab"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@drawable/login_buttons">
+
+            <!-- Event Name -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Event Name"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="8dp" />
+            <EditText
+                android:id="@+id/eventName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Event Name"
+                android:textSize="16sp"
+                android:padding="12dp"
+                android:background="@drawable/input_bg"
+                android:layout_marginBottom="15dp" />
+
+            <!-- Event Date -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Event Date (DD/MM/YYYY)"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="8dp" />
+            <EditText
+                android:id="@+id/eventDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Event Date"
+                android:textSize="16sp"
+                android:padding="12dp"
+                android:background="@drawable/input_bg"
+                android:focusable="false"
+                android:clickable="true"
+                android:layout_marginBottom="15dp" />
+
+            <!-- Event Time -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Event Time (HH:MM AM/PM)"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="8dp" />
+            <EditText
+                android:id="@+id/eventTime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Event Time"
+                android:textSize="16sp"
+                android:padding="12dp"
+                android:background="@drawable/input_bg"
+                android:focusable="false"
+                android:clickable="true"
+                android:layout_marginBottom="15dp" />
+
+            <!-- Event Category -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Specify Category"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="8dp" />
+            <Spinner
+                android:id="@+id/eventCategory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/spinner_bg"
+                android:padding="12dp"
+                android:layout_marginBottom="15dp" />
+
+            <!-- Event Type -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Specify Type"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="8dp" />
+            <Spinner
+                android:id="@+id/eventType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/spinner_bg"
+                android:padding="12dp"
+                android:layout_marginBottom="15dp" />
+
+            <!-- Event Location -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Event Location (Address)"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="8dp" />
+            <EditText
+                android:id="@+id/eventLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Event Location"
+                android:textSize="16sp"
+                android:padding="12dp"
+                android:background="@drawable/input_bg"
+                android:layout_marginBottom="15dp" />
+
+            <!-- Event Description -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Event Description"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="8dp" />
+            <EditText
+                android:id="@+id/eventDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Event Description"
+                android:textSize="16sp"
+                android:padding="12dp"
+                android:background="@drawable/input_bg"
+                android:inputType="textMultiLine"
+                android:minLines="3"
+                android:layout_marginBottom="15dp" />
+
+            <!-- Maximum Attendees -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Maximum Attendees"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="8dp" />
+            <EditText
+                android:id="@+id/maxAttendees"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Maximum Attendees"
+                android:textSize="16sp"
+                android:padding="12dp"
+                android:background="@drawable/input_bg"
+                android:inputType="numberDecimal"
+                android:layout_marginBottom="15dp" />
+
+            <!-- Event Image -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Event Image"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="8dp" />
+
+            <ImageView
+                android:id="@+id/eventImageView"
+                android:layout_width="231dp"
+                android:layout_height="192dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="20dp"
+                android:background="@drawable/login_buttons"
+
+                android:contentDescription="Event Image"
+                android:scaleType="centerCrop"
+                android:src="@drawable/image" />
+
+            <!-- Upload Image -->
+            <Button
+                android:id="@+id/uploadImageButton"
+                android:layout_width="wrap_content"
+                android:layout_gravity="center"
+                android:layout_height="wrap_content"
+                android:text="Upload Event Image"
+                android:textSize="16sp"
+                android:background="@drawable/button_bg"
+                android:textColor="#FFF"
+                android:layout_marginBottom="15dp" />
+
+            <!-- Organizer Name -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Organizer Name"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="8dp" />
+            <EditText
+                android:id="@+id/organizerName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Organizer Name"
+                android:textSize="16sp"
+                android:padding="12dp"
+                android:background="@drawable/input_bg"
+                android:layout_marginBottom="15dp" />
+
+            <!-- Organizer Contact -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Organizer Contact (Phone/Email)"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="8dp" />
+            <EditText
+                android:id="@+id/organizerContact"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Organizer Contact"
+                android:textSize="16sp"
+                android:padding="12dp"
+                android:background="@drawable/input_bg"
+                android:inputType="phone"
+                android:layout_marginBottom="15dp" />
+
+        </LinearLayout>
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/submitEventButton"
+            android:layout_width="300dp"
+            android:layout_gravity="center"
+            android:layout_height="wrap_content"
+            android:text="Submit Event"
+            android:textSize="18sp"
+            android:textColor="#FFF"
+            android:background="@drawable/another_background"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="15dp" />
+
+    </LinearLayout>
+</ScrollView>

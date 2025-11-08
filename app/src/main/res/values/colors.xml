@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="main">#C8B18B</color>
+
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorPrimary">#1CA4E7</color>
+    <color name="colorPrimaryVariant">#4108C1</color>
+    <color name="colorSecondary">#03DAC5</color>
+    <color name="Signup">#CAEBE9</color>
+    <color name="red">#DA0303</color>
+    <color name="lightred">#A506CF</color>
+
+
+
+    <!-- Dark Theme Colors -->
+    <color name="colorPrimaryDark">#000000</color>
+    <color name="colorPrimaryVariantDark">#444444</color>
+    <color name="colorSecondaryDark">#4A5858</color>
+    <color name="Signupdark">#3A3939</color>
+</resources>

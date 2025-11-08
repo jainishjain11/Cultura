@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:id="@+id/rootLayout"
+
+    android:scrollbars="none"
+    android:background="@color/main"
+    android:layout_height="match_parent">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:layout_marginStart="-2dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:text="Personal Information"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:id="@+id/personal"
+                android:textColor="@color/black"
+                android:layout_marginStart="20dp"
+                android:textSize="25sp"
+
+                android:textStyle="bold"
+                />
+            <!-- Adds space between the two TextViews -->
+
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginEnd="15dp"
+            android:layout_marginStart="15dp"
+            android:background="@drawable/login_buttons"
+            android:gravity="center_horizontal"
+            android:padding="1dp">
+
+
+
+
+            <ScrollView
+                xmlns:android="http://schemas.android.com/apk/res/android"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <!-- Block 1: User Name -->
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="12dp"
+                        android:background="@drawable/questions"
+                        android:layout_marginBottom="30dp"
+                        android:layout_marginTop="18dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="  Enter Your Full Name"
+                            android:layout_marginBottom="10dp"
+                            android:textSize="18sp"
+                            android:textColor="@android:color/black" />
+
+
+                        <EditText
+                            android:id="@+id/name"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="  Enter your full name"
+                            android:padding="12dp"
+                            android:background="@drawable/question_text_background"
+                            android:textColorHint="@color/colorSecondaryDark"/>
+                    </LinearLayout>
+
+
+
+
+
+
+                    <!-- Block 2: Age -->
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="12dp"
+
+                        android:background="@drawable/questions"
+
+                        android:layout_marginBottom="30dp">
+
+                        <TextView
+
+                            android:text="  Enter Your Age"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="10dp"
+                            android:textSize="18sp"
+                            android:textColor="@android:color/black" />
+
+                        <EditText
+                            android:id="@+id/age"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="  Enter Your Age"
+                            android:textColorHint="@color/colorSecondaryDark"
+                            android:background="@drawable/question_text_background"
+                            android:inputType="number"
+                            android:padding="12dp" />
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="12dp"
+
+                        android:background="@drawable/questions"
+
+                        android:layout_marginBottom="30dp">
+
+                        <!-- User Role -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Select your role:"
+                            android:layout_marginBottom="10dp"
+                            android:textSize="18sp"
+                            android:textColor="@android:color/black"/>
+
+                        <RadioGroup
+                            android:id="@+id/radioGroupUserRole"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content">
+
+                            <RadioButton
+                                android:id="@+id/radioResearcher"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Researcher"/>
+
+                            <RadioButton
+                                android:id="@+id/radioEnthusiast"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Enthusiast"/>
+
+                            <RadioButton
+                                android:id="@+id/radioVolunteer"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Volunteer"/>
+
+                            <RadioButton
+                                android:id="@+id/radioContributor"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Contributor"/>
+                        </RadioGroup>
+
+                    </LinearLayout>
+
+
+                    <!-- Block 3: Phone Number -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="12dp"
+                        android:background="@drawable/questions"
+                        android:layout_marginBottom="30dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="  Enter Your Phone Number"
+                            android:layout_marginBottom="10dp"
+                            android:textSize="18sp"
+                            android:textColor="@android:color/black" />
+
+                        <EditText
+                            android:id="@+id/editPhoneNumber"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="  Phone Number"
+                            android:textColorHint="@color/colorSecondaryDark"
+                            android:background="@drawable/question_text_background"
+                            android:inputType="phone"
+                            android:padding="12dp" />
+                    </LinearLayout>
+
+                    <!-- Block 4: Gender -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="12dp"
+                        android:background="@drawable/questions"
+                        android:layout_marginBottom="30dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Select Your Gender"
+                            android:textSize="18sp"
+                            android:textColor="@android:color/black" />
+
+                        <RadioGroup
+                            android:id="@+id/radioGender"
+                            android:layout_width="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <RadioButton
+                                android:id="@+id/radioMale"
+                                android:layout_marginStart="5dp"
+                                android:layout_width="wrap_content"
+                                android:textColor="@color/colorSecondaryDark"
+                                android:layout_height="wrap_content"
+
+                                android:text="Male" />
+
+                            <RadioButton
+                                android:id="@+id/radioFemale"
+                                android:layout_marginStart="40dp"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="@color/colorSecondaryDark"
+                                android:text="Female" />
+
+                            <RadioButton
+                                android:id="@+id/radioOther"
+                                android:layout_width="wrap_content"
+                                android:layout_marginStart="40dp"
+                                android:layout_height="wrap_content"
+                                android:textColor="@color/colorSecondaryDark"
+                                android:text="Other" />
+                        </RadioGroup>
+                    </LinearLayout>
+
+                    <!-- Block 5: Address -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="12dp"
+                        android:background="@drawable/questions"
+                        android:layout_marginBottom="18dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Current Address"
+                            android:textSize="18sp"
+                            android:layout_marginBottom="10dp"
+                            android:textColor="@android:color/black" />
+
+
+
+                        <EditText
+                            android:id="@+id/address"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:padding="8dp"
+                            android:textColor="#000"
+                            android:hint="Enter your address" />
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+            </ScrollView>
+
+
+
+
+
+
+
+        </LinearLayout>
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone" />
+
+
+        <Button
+            android:id="@+id/btnNext"
+
+            android:layout_marginTop="20dp"
+
+            android:text="Next 📍"
+            android:layout_width="240dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@drawable/a_button"
+            android:padding="6dp"
+
+            android:textColor="@android:color/white" />
+
+
+
+    </LinearLayout>
+</ScrollView>

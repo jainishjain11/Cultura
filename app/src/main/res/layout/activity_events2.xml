@@ -1,0 +1,676 @@
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main">
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="0dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="1dp">
+
+            <!-- Header with Back Button and Title -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageButton
+                    android:id="@+id/backButton"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/back" />
+
+                <TextView
+                    android:id="@+id/topTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:text="Ongoing Events"
+                    android:textColor="#000000"
+                    android:textSize="28sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="vertical">
+
+                    <!-- Post -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/post_card_bg"
+                        android:padding="16dp"
+                        android:orientation="vertical"
+                        android:layout_marginBottom="20dp"
+                        android:elevation="6dp">
+
+                        <!-- Profile Info -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                            <ImageView
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/profile"
+                                android:background="@drawable/circle_background" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Rishabh"
+                                android:textSize="16sp"
+                                android:textStyle="bold"
+                                android:layout_marginStart="10dp"
+                                android:textColor="#000" />
+                        </LinearLayout>
+
+                        <!-- Post Image -->
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="200dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/img_15"
+                            android:layout_marginTop="10dp" />
+
+                        <!-- Post Caption -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="🏛️ Exploring the timeless beauty of ancient architecture! #CulturalHeritage #History"
+                            android:textSize="14sp"
+                            android:textColor="#333"
+                            android:layout_marginTop="8dp" />
+
+                        <!-- Like and Comment Section -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginTop="10dp">
+
+                            <ImageButton
+
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:scaleType="centerCrop"
+                                android:background="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/like_icon" />
+
+                            <TextView
+
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="220 Likes"
+                                android:textSize="14sp"
+                                android:layout_marginStart="6dp"
+                                android:textColor="#555" />
+
+                            <ImageButton
+
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:scaleType="centerCrop"
+                                android:background="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/comment_icon"
+                                android:layout_marginStart="20dp" />
+
+                            <TextView
+
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="65 Comments"
+                                android:textSize="14sp"
+                                android:layout_marginStart="6dp"
+                                android:textColor="#555" />
+
+                            <ImageButton
+
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:scaleType="centerCrop"
+                                android:background="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/share_icon"
+                                android:layout_marginStart="20dp" />
+
+                            <TextView
+
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Share"
+                                android:textSize="14sp"
+                                android:layout_marginStart="6dp"
+                                android:textColor="#555" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- Post -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/post_card_bg"
+                        android:padding="16dp"
+                        android:orientation="vertical"
+                        android:layout_marginBottom="20dp"
+                        android:elevation="6dp">
+
+                        <!-- Profile Info -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                            <ImageView
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/profile"
+                                android:background="@drawable/circle_background" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Shudhanshu"
+                                android:textSize="16sp"
+                                android:textStyle="bold"
+                                android:layout_marginStart="10dp"
+                                android:textColor="#000" />
+                        </LinearLayout>
+
+                        <!-- Post Image -->
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="200dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/img_16"
+                            android:layout_marginTop="10dp" />
+
+                        <!-- Post Caption -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="🎭 Witnessing the vibrant colors of our traditional festival! #CulturalPride #TraditionLivesOn"
+                            android:textSize="14sp"
+                            android:textColor="#333"
+                            android:layout_marginTop="8dp" />
+
+                        <!-- Like and Comment Section -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginTop="10dp">
+
+                            <ImageButton
+
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:scaleType="centerCrop"
+                                android:background="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/like_icon" />
+
+                            <TextView
+
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="340 Likes"
+                                android:textSize="14sp"
+                                android:layout_marginStart="6dp"
+                                android:textColor="#555" />
+
+                            <ImageButton
+
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:scaleType="centerCrop"
+                                android:background="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/comment_icon"
+                                android:layout_marginStart="20dp" />
+
+                            <TextView
+
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="98 Comments"
+                                android:textSize="14sp"
+                                android:layout_marginStart="6dp"
+                                android:textColor="#555" />
+
+                            <ImageButton
+
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:scaleType="centerCrop"
+                                android:background="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/share_icon"
+                                android:layout_marginStart="20dp" />
+
+                            <TextView
+
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Share"
+                                android:textSize="14sp"
+                                android:layout_marginStart="6dp"
+                                android:textColor="#555" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- Post -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/post_card_bg"
+                        android:padding="16dp"
+                        android:orientation="vertical"
+                        android:layout_marginBottom="20dp"
+                        android:elevation="6dp">
+
+                        <!-- Profile Info -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                            <ImageView
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/profile"
+                                android:background="@drawable/circle_background" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Ashwini"
+                                android:textSize="16sp"
+                                android:textStyle="bold"
+                                android:layout_marginStart="10dp"
+                                android:textColor="#000" />
+                        </LinearLayout>
+
+                        <!-- Post Image -->
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="200dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/img_17"
+                            android:layout_marginTop="10dp" />
+
+                        <!-- Post Caption -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="🏛️ Exploring the rich history of this ancient marvel! #CulturalHeritage #TimelessBeauty"
+                            android:textSize="14sp"
+                            android:textColor="#333"
+                            android:layout_marginTop="8dp" />
+
+                        <!-- Like and Comment Section -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginTop="10dp">
+
+                            <ImageButton
+
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:scaleType="centerCrop"
+                                android:background="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/like_icon" />
+
+                            <TextView
+
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="560 Likes"
+                                android:textSize="14sp"
+                                android:layout_marginStart="6dp"
+                                android:textColor="#555" />
+
+                            <ImageButton
+
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:scaleType="centerCrop"
+                                android:background="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/comment_icon"
+                                android:layout_marginStart="20dp" />
+
+                            <TextView
+
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="215 Comments"
+                                android:textSize="14sp"
+                                android:layout_marginStart="6dp"
+                                android:textColor="#555" />
+
+                            <ImageButton
+
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:scaleType="centerCrop"
+                                android:background="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/share_icon"
+                                android:layout_marginStart="20dp" />
+
+                            <TextView
+
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Share"
+                                android:textSize="14sp"
+                                android:layout_marginStart="6dp"
+                                android:textColor="#555" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- Post -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/post_card_bg"
+                        android:padding="16dp"
+                        android:orientation="vertical"
+                        android:layout_marginBottom="20dp"
+                        android:elevation="6dp">
+
+                        <!-- Profile Info -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                            <ImageView
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/profile"
+                                android:background="@drawable/circle_background" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Aryan Raj"
+                                android:textSize="16sp"
+                                android:textStyle="bold"
+                                android:layout_marginStart="10dp"
+                                android:textColor="#000" />
+                        </LinearLayout>
+
+                        <!-- Post Image -->
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="200dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/img_18"
+                            android:layout_marginTop="10dp" />
+
+                        <!-- Post Caption -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="🎭 Witness the beauty of traditional dance and heritage festivals! #CulturalLegacy #TraditionLivesOn"
+                            android:textSize="14sp"
+                            android:textColor="#333"
+                            android:layout_marginTop="8dp" />
+
+                        <!-- Like and Comment Section -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginTop="10dp">
+
+                            <ImageButton
+
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:scaleType="centerCrop"
+                                android:background="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/like_icon" />
+
+                            <TextView
+
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="890 Likes"
+                                android:textSize="14sp"
+                                android:layout_marginStart="6dp"
+                                android:textColor="#555" />
+
+                            <ImageButton
+
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:scaleType="centerCrop"
+                                android:background="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/comment_icon"
+                                android:layout_marginStart="20dp" />
+
+                            <TextView
+
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="350 Comments"
+                                android:textSize="14sp"
+                                android:layout_marginStart="6dp"
+                                android:textColor="#555" />
+
+                            <ImageButton
+                                android:id="@+id/shareButton"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:scaleType="centerCrop"
+                                android:background="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/share_icon"
+                                android:layout_marginStart="20dp" />
+
+                            <TextView
+
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Share"
+                                android:textSize="14sp"
+                                android:layout_marginStart="6dp"
+                                android:textColor="#555" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Post 1 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/post_card_bg"
+                    android:padding="16dp"
+                    android:orientation="vertical"
+                    android:layout_marginBottom="20dp"
+                    android:elevation="6dp">
+
+                    <!-- Profile Info -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/profile"
+                            android:background="@drawable/circle_background" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Anuj Munda"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:layout_marginStart="10dp"
+                            android:textColor="#000" />
+                    </LinearLayout>
+
+                    <!-- Post Image -->
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/img_19"
+                        android:layout_marginTop="10dp" />
+
+                    <!-- Post Caption -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="🍛 Nothing beats the taste of authentic traditional cuisine! Exploring flavors from the past to keep the culture alive. #FoodHeritage #TraditionalTaste"
+                        android:textSize="14sp"
+                        android:textColor="#333"
+                        android:layout_marginTop="8dp" />
+
+                    <!-- Like and Comment Section -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginTop="10dp">
+
+                        <ImageButton
+
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+
+                            android:scaleType="centerCrop"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:src="@drawable/like_icon" />
+
+                        <TextView
+
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="120 Likes"
+                            android:textSize="14sp"
+                            android:layout_marginStart="6dp"
+                            android:textColor="#555" />
+
+                        <ImageButton
+
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+
+                            android:scaleType="centerCrop"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:src="@drawable/comment_icon"
+                            android:layout_marginStart="20dp" />
+
+
+
+                        <TextView
+
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="45 Comments"
+                            android:textSize="14sp"
+                            android:layout_marginStart="6dp"
+                            android:textColor="#555" />
+
+                        <ImageButton
+                            android:id="@+id/Share"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+
+                            android:scaleType="centerCrop"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:src="@drawable/share_icon"
+                            android:layout_marginStart="20dp" />
+                        <TextView
+
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Share"
+                            android:textSize="14sp"
+                            android:layout_marginStart="6dp"
+                            android:textColor="#555" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Floating Action Button (Outside ScrollView) -->
+    <ImageButton
+        android:id="@+id/addPostButton"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:padding="3dp"
+        android:scaleType="centerCrop"
+        android:background="@drawable/circle"
+
+        android:src="@drawable/img_20"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="16dp"/>
+
+
+</RelativeLayout>

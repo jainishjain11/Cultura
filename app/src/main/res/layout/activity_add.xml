@@ -1,0 +1,264 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="@color/main">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+
+        <!-- Back Button & Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingBottom="16dp">
+
+            <ImageButton
+                android:id="@+id/backButton"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@null"
+                android:scaleType="centerCrop"
+                android:src="@drawable/back" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="3dp"
+
+                android:textColor="#000000"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:text="Let's Preserve Your Culture"/>
+        </LinearLayout>
+
+        <!-- Festival Name -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="Enter Festival Name"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/festivalName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Festival Name"
+
+            android:textColorHint="#808080"
+            android:padding="12dp"
+            android:background="@drawable/input_bg"
+            android:layout_marginTop="5dp" />
+
+        <!-- Festival Date -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Specify date"
+            android:layout_marginTop="30dp"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+        <EditText
+            android:id="@+id/festivalDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Festival Date"
+            android:focusable="false"
+            android:clickable="true"
+            android:padding="12dp"
+            android:background="@drawable/input_bg"
+            android:layout_marginTop="5dp" />
+
+
+        <!-- Region / Culture Selection -->
+
+        <!-- Rituals & Customs -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Describe about your culture "
+            android:layout_marginTop="30dp"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+        <EditText
+            android:id="@+id/ritualsDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Describe Your Rituals and Customs"
+            android:textColorHint="#808080"
+            android:padding="12dp"
+            android:background="@drawable/input_bg"
+            android:layout_marginTop="5dp"
+
+            android:gravity="top" />
+
+        <!-- Special Foods & Offerings -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tell About your Traditional Food"
+            android:layout_marginTop="30dp"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+        <EditText
+            android:id="@+id/specialFood"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Special Foods / Offerings"
+            android:textColorHint="#808080"
+            android:padding="12dp"
+            android:background="@drawable/input_bg"
+            android:layout_marginTop="5dp"/>
+
+        <!-- Traditional Attire -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tell About your Traditional Dresses"
+            android:layout_marginTop="30dp"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+        <EditText
+            android:id="@+id/traditionalAttire"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Traditional Attire Worn"
+            android:textColorHint="#808080"
+            android:padding="12dp"
+            android:background="@drawable/input_bg"
+            android:layout_marginTop="5dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Any Traditional dance ?"
+            android:layout_marginTop="30dp"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+        <!-- Music or Dance -->
+        <EditText
+            android:id="@+id/musicDance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Music/Dance Associated"
+            android:textColorHint="#808080"
+            android:padding="12dp"
+            android:background="@drawable/input_bg"
+            android:layout_marginTop="5dp"/>
+
+        <!-- Religious or Spiritual Aspect -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Religious Aspects"
+            android:layout_marginTop="30dp"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+        <EditText
+            android:id="@+id/spiritualAspect"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Religious/Spiritual Aspect (Prayers, Gods, etc.)"
+            android:textColorHint="#808080"
+            android:padding="12dp"
+            android:background="@drawable/input_bg"
+            android:layout_marginTop="5dp"/>
+
+        <!-- Symbols & Objects Used -->
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Restrictions/Taboos"
+            android:layout_marginTop="30dp"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+        <!-- Taboos & Restrictions -->
+        <EditText
+            android:id="@+id/taboos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Taboos and Restrictions (What shouldn't be done?)"
+            android:textColorHint="#808080"
+            android:padding="12dp"
+            android:background="@drawable/input_bg"
+            android:layout_marginTop="5dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Some more Information :"
+            android:textSize="16sp"
+            android:layout_marginTop="30dp"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+
+        <!-- History & Legends -->
+        <EditText
+            android:id="@+id/festivalHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="History and Legends (Origin of Festival)"
+            android:textColorHint="#808080"
+            android:padding="12dp"
+            android:background="@drawable/input_bg"
+            android:layout_marginTop="10dp"
+            android:minLines="4"
+            android:maxLines="6"
+            android:gravity="top"/>
+
+        <!-- Community Involvement -->
+        <EditText
+            android:id="@+id/communityInvolvement"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Community Involvement (How is it celebrated?)"
+            android:textColorHint="#808080"
+            android:padding="12dp"
+            android:background="@drawable/input_bg"
+            android:layout_marginTop="10dp"
+            android:minLines="4"
+            android:maxLines="6"
+            android:gravity="top"/>
+
+        <!-- Greetings & Wishes -->
+        <EditText
+            android:id="@+id/greetingsWishes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Festival Greetings and Wishes (Common Phrases)"
+            android:textColorHint="#808080"
+            android:padding="12dp"
+            android:background="@drawable/input_bg"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/submitButton"
+            android:layout_width="wrap_content"
+            android:layout_gravity="center"
+            android:layout_height="wrap_content"
+            android:text="Submit and Preserve"
+            android:backgroundTint="#7CB342"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="50dp"/>
+    </LinearLayout>
+</ScrollView>
